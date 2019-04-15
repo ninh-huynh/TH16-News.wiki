@@ -19,3 +19,6 @@
 - Quokka.js
 - TODO Highlight
 - ...
+
+# Git client:
+- [Git Kraken](https://www.gitkraken.com/)
