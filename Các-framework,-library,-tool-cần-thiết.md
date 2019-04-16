@@ -10,7 +10,7 @@
 - Bootstrap 4, Font awesome 4, Font Awesome 5 Free & Pro snippets]
 - Bracket Pair Colorizer
 - Debugger for Chrome
-- ESLint
+- **ESLint**
 - GitLens
 - HTML Snippets
 - jQuery Code Snippets
@@ -22,3 +22,7 @@
 
 # Git client:
 - [Git Kraken](https://www.gitkraken.com/)
+
+# Code convention:
+- ESLint
+- Quy tắc chung: [ESLint:recommended](https://eslint.org/docs/rules/)
