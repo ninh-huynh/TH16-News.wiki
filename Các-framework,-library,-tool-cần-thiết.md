@@ -1,8 +1,13 @@
 # Framework
+## Font-end
 - [Bootstrap](https://getbootstrap.com/)
 - [Font Awesome 5](https://fontawesome.com/)
 - [jQuery](https://jquery.com/)
-- Updating...
+## Back-end
+- [ExpressJS](https://www.npmjs.com/package/express)
+- [EJS](https://www.npmjs.com/package/ejs)
+- [Express EJS layout](https://www.npmjs.com/package/express-ejs-layouts)
+- [MySQL](https://www.npmjs.com/package/mysql)
 
 # Visual Studio Code Extension:
 - Auto Rename Tag
