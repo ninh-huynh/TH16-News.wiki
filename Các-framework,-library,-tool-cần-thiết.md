@@ -8,6 +8,7 @@
 - [EJS](https://www.npmjs.com/package/ejs)
 - [Express EJS layout](https://www.npmjs.com/package/express-ejs-layouts)
 - [MySQL](https://www.npmjs.com/package/mysql)
+- [Knex.js](https://knexjs.org/)
 # Thư viện hỗ trợ thêm
 - [MomentJS](http://momentjs.com/)
 # Visual Studio Code Extension:
